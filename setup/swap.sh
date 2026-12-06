@@ -2,6 +2,8 @@
 set -euo pipefail
 apt update
 apt install util-linux -y
+
+echo need to run as "su -l" or sudo
 SWAPFILE="/swapfile"
 SWAPSIZE="12G"
 
