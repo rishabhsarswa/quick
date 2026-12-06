@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
-
+apt update
+apt install util-linux -y
 SWAPFILE="/swapfile"
 SWAPSIZE="12G"
 
