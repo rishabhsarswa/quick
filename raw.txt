@@ -1,1 +1,37 @@
 
+
+linux /vmlinuz root=/dev/sda1 rw init=/bin/sh hugepages=0 crashkernel=0M maxcpus=1 nosmp nomodeset
+
+
+
+4. Set initramfs to include only strictly required drivers (MODULES=dep):
+	• Debian / Ubuntu / Mint:
+Open /etc/initramfs-tools/initramfs.conf (e.g., nano /etc/initramfs-tools/initramfs.conf), change MODULES=most to MODULES=dep (and optionally COMPRESS=xz), save, and run:bash
+update-initramfs -u
+Use code with caution
+
+
+
+apt install grub-pc
+and remove sudo in debootstrab
+
+
+
+sudo apt update
+sudo apt install firmware-b43-installer
+
+
+
+sudo apt update && sudo apt install icewm icewm-themes
+
+
+DBUS_FATAL_WARNINGS=0 simple-scan
+
+
+system-config-printer
+
+google-chrome --no-sandbox --disable-gpu --ozone-platform=x11
+
+freetube --no-sandbox --disable-gpu --ozone-platform=x11
+
+
