@@ -35,3 +35,9 @@ google-chrome --no-sandbox --disable-gpu --ozone-platform=x11
 freetube --no-sandbox --disable-gpu --ozone-platform=x11
 
 
+
+adb shell "/system/bin/device_config delete activity_manager max_phantom_processes"
+adb shell "/system/bin/device_config set_sync_disabled_for_tests none"
+adb shell settings delete global settings_enable_monitor_phantom_procs
+
+
